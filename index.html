@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+<h1>College Management & Grievance System</h1>
+
+<nav>
+
+<a href="#">Home</a>
+
+<a href="#students">Students</a>
+
+<a href="#grievance">Grievance</a>
+
+<a href="#about">About</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>Welcome</h2>
+
+<p>Manage Students and Submit Grievances Easily</p>
+
+</section>
+
+<div class="container">
+
+<section id="students">
+
+<h2>Student Registration</h2>
+
+<form id="studentForm">
+
+<input type="text" id="name" placeholder="Student Name" required>
+
+<input type="text" id="roll" placeholder="Roll Number" required>
+
+<input type="email" id="email" placeholder="Email" required>
+
+<input type="text" id="dept" placeholder="Department" required>
+
+<button>Add Student</button>
+
+</form>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+
+<th>Roll</th>
+
+<th>Email</th>
+
+<th>Department</th>
+
+</tr>
+
+</thead>
+
+<tbody id="studentTable">
+
+</tbody>
+
+</table>
+
+</section>
+
+<section id="grievance">
+
+<h2>Submit Grievance</h2>
+
+<form id="grievanceForm">
+
+<input type="text" id="gname" placeholder="Student Name" required>
+
+<input type="text" id="groll" placeholder="Roll Number" required>
+
+<input type="text" id="subject" placeholder="Subject" required>
+
+<textarea id="message" placeholder="Write Complaint"></textarea>
+
+<button>Submit</button>
+
+</form>
+
+<div id="grievanceList"></div>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
